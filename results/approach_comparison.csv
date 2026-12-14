@@ -1,0 +1,4 @@
+approach,est_jobs,expected_loss,guarantee_spend,high_poverty_share,pct_jobs_vs_hist,pct_loss_vs_hist,constraints_binding
+1. Historical allocation (FY2018-20 actual),1352732,907753929.100141,45942611929.22,0.0563363643971198,0,0,-
+2. Heuristic (rank by jobs per expected-loss $),1538385.9015781,879815896.21511,45942611929.22,0.0563363643971198,13.7243668057015,-3.07770993761775,budget / loss ceiling / capacity bands (see notes)
+3. Linear program (lpSolve),1568611.06931145,907753929.100144,45942611929.2199,0.0563363643971199,15.9587463970283,3.10862446895044e-13,see binding table

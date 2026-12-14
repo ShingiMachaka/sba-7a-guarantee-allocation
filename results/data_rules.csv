@@ -1,0 +1,11 @@
+rule,records,treatment
+Outcome needs review (charge-off with no usable date),20,Dropped from modeling and allocation
+Terms above 300 months,7216,Kept; term is not a model feature
+Zero-month terms,232,Set to missing; term not a model feature
+Zero interest rates,14,"Set to missing, filled with the training median"
+Guarantee ratio = 1.0,1,Kept (valid)
+Guarantee ratio above 1,0,Capped at 1 (none expected)
+Job counts above the cap,365,Capped at 240 (99.9th percentile of training years); LP job parameters only
+Charge-off larger than gross loan (severity ratio > 1),241,Ratio capped at 1 in the severity average
+Exact repeated records,332,Kept in main run; the robustness checks repeat the key results without them
+Unknown poverty (county not matched or no estimate),1184,Kept for modeling; excluded from the equity-tier LP

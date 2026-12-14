@@ -1,0 +1,20 @@
+# raw input data (public, but too large for GitHub)
+*.csv
+!results/*.csv
+acs5_*_county.txt
+acs5_*_county.json
+input/
+out/
+out_*/
+# R session files
+.Rhistory
+.RData
+.Rproj.user/
+rsconnect/
+# keys and environment
+.Renviron
+.env
+# OS / Office temp files
+desktop.ini
+.DS_Store
+~$*

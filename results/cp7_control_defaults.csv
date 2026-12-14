@@ -1,0 +1,9 @@
+control,label,value,source_type,source
+budget_mult,Guarantee budget (x FY2018-20 total),1,Data,Total FY2018-20 guarantee dollars in our segments ($45.9B). Keeping it equal makes the comparison like-for-like.
+loss_mult,Expected-loss limit (x FY2018-20 level),1,Data,"Expected loss of the actual FY2018-20 allocation, so the tool never adds risk unless the user allows it."
+floor,High-poverty floor (share of dollars),0.0563363643971198,Data (policy choice to change),High-poverty share of FY2018-20 dollars (5.63%). Population share is 9.3%; choosing a higher floor is SBA's policy call.
+cap_lo,Capacity band: lowest multiple,0.5,Team choice,Our assumption: no group falls below half its past dollars. Not SBA policy; no demand data available.
+cap_hi,Capacity band: highest multiple,1.5,Team choice,Our assumption: no group grows past 1.5x its past dollars. The largest driver of the result.
+severity,Loss severity (share of a charged-off loan lost),0.782112201908103,Data,"Average charged-off share of a loan, FY2010-15 charge-offs. Changes loss dollars, not the allocation."
+poverty_cut,High-poverty county cut-off,0.2,Census convention,"Census Bureau poverty-area convention (20%+), applied to counties."
+jobs_cap,Jobs cap per loan,240,Data,99.9th percentile of training-year job counts; trims a few extreme lender entries.

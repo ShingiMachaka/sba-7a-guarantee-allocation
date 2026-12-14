@@ -1,0 +1,6 @@
+step,n
+Original SBA records,934089
+FY2010-FY2020 approvals,588049
+After removing cancelled / undisbursed records,515427
+After removing records outside 50 states + DC (working sample),510821
+After dropping outcome-needs-review records (modeling sample),510801
